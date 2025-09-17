@@ -1,0 +1,17 @@
+{
+  "name": "metascrape-api",
+  "version": "1.0.0",
+  "description": "A Netlify function API for scraping website metadata",
+  "main": "netlify/functions/metascrape.js",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step required'",
+    "deploy": "netlify deploy --prod"
+  },
+  "keywords": ["netlify", "functions", "api", "metadata", "scraper"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
