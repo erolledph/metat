@@ -11,7 +11,7 @@ A simple Netlify function API for scraping website metadata using the URL Meta A
 
 ### Endpoint
 ```
-GET https://yourdomain.com/metascrape?url=example.com
+GET https://yourdomain.com/.netlify/functions/metascrape?url=example.com
 ```
 
 ### Parameters
